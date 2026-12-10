@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Angeliki Moschopoulou
 
-<!--
-**AngelikiMoschopoulou/AngelikiMoschopoulou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistician. I am currently studying for an MSc in **Research Methodology in Biomedicine, Biostatistics and Clinical Bioinformatics** (University of Thessaly), and I hold an MSc in **Statistics, Actuarial & Financial Mathematics** (University of the Aegean).
 
-Here are some ideas to get you started:
+I work mainly in **R**, on statistical inference, hypothesis testing, sample size and power, simulation, and modelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tools & methods
+
+**Languages:** R · Python  
+**Statistics:** statistical inference · hypothesis testing · confidence intervals · sample size & power · maximum likelihood · regression · multivariate analysis  
+**Modelling:** Monte Carlo simulation · stochastic differential equations · risk measures · actuarial models · machine learning
+
+---
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/angeliki-moschopoulou/)
